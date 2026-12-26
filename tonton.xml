@@ -28,116 +28,6 @@
     <display-name>FIFA+</display-name>
     <icon src="https://headend-api.tonton.com.my/v400/imageHelper.php?id=6576795:378:CHANNEL:IMAGE:png&amp;w=200"/>
   </channel>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="tv3">
-    <title>Khilaf Yang Tertulis</title>
-    <desc>Kesetiaan Misha mula teruji apabila akhir-akhir ini dia mula merasakan kekurangan kasih sayang dan perhatian daripada suami. Suaminya Firdaus jarang bersamanya kerana tuntutan kerja sebagai jurutera di Syarikat Pelantar Minyak.</desc>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="tv3">
-    <title>Wow Shop</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="tv3">
-    <title>Buletin Pagi (2026/2027)</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="tv3">
-    <title>Malaysia Hari Ini 2026/2027</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="tv3">
-    <title>Beyblade X (Gen 4)</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225033200 +0000" channel="tv3">
-    <title>Kampong Gatal (Kgg)</title>
-    <desc>Maya, 28 tahun, merupakan seorang peniaga nasi lemak, yang kerap putus cinta dan kemudiannya putus tunang, menyebabkan dia hilang keyakinan diri. Maya sangat meminati seorang lelaki, Amir, 30-an, seorang posmen yang masih bujang.</desc>
-  </programme>
-  <programme start="20261225033200 +0000" stop="20261225040000 +0000" channel="tv3">
-    <title>Dapur Panas 2021</title>
-    <desc>Episod ini, Cef Naem ke Resort Tasik Kebun Serendah, Selangor bersama selebriti, Syamel akan menyediakan hidangan kampung seperti Kurma Kambing, Tenggiri Masak Taucu dan pencuci mulut Butir Nangka.</desc>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225040500 +0000" channel="tv3">
-    <title>Wanita Hari Ini Vibe</title>
-  </programme>
-  <programme start="20261225040500 +0000" stop="20261225050000 +0000" channel="tv3">
-    <title>Wow Shop</title>
-  </programme>
-  <programme start="20261225050000 +0000" stop="20261225070000 +0000" channel="tv3">
-    <title>Telefilem - Kerana Terpaksa Aku Relakan</title>
-    <desc>Indah berkahwin dengan Tajul dan kini sarat mengandung. Lebih gembira apabila Datuk Sofia, ibu mertuanya berjaya menemukan dia dengan ibu kandung yang selama ini disangka mati. Tajul membawa Indah ke lokasi pertemuan kali pertama mereka.</desc>
-  </programme>
-  <programme start="20261225070000 +0000" stop="20261225080000 +0000" channel="tv3">
-    <title>Cermin Kehidupan :Sedekah Salah Niat</title>
-    <desc>Fajar dan isterinya sangat memerlukan wang untuk mengubati anaknya Afifah yang mungkin akan lumpuh lalu meminjam dari abangnya Lokman dengan syarat 1 bulan pinjaman dan kedai runcitnya menjadi cagaran.</desc>
-  </programme>
-  <programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="tv3">
-    <title>Bersamamu 2026/2027</title>
-    <desc>Sebuah program kemanusiaan yang menyelami dan memaparkan kehidupan individu dan keluarga daripada golongan yang kurang bernasib baik. Penonton boleh menyalurkan sumbangan melalui Tabung Bersamamu TV3.</desc>
-  </programme>
-  <programme start="20261225083000 +0000" stop="20261225090000 +0000" channel="tv3">
-    <title>Fiqh Wanita 2015</title>
-    <desc>WANITA Vs FESYEN.  Episod ini undangan membincangkan topik &quot;Wanita Vs Fesyen&quot;. Antara isu yang dibincangkan adalah kaedah memakai tudung termasuk istilah menutup kepala yang tercatat dalam Al-Quran.</desc>
-  </programme>
-  <programme start="20261225090000 +0000" stop="20261225100000 +0000" channel="tv3">
-    <title>Setia Itu Mahal</title>
-    <desc>Dalina mula berubah selepas pertemuannya dengan Tengku Farid di hospital. Dalina kenakan gaun warna hijau lembut pemberian Tengku Farid. Hakim tertanya bila Dalina beli gaun tersebut yang dia tak pernah tengok.</desc>
-  </programme>
-  <programme start="20261225100000 +0000" stop="20261225110000 +0000" channel="tv3">
-    <title>Perempuan Tidak Ternikah</title>
-    <desc>Riana dan Rayyan nyaris-nyaris bertemu dengan Malek dan Sakinah, tetapi mereka tidak bertemu akhirnya. Melihat hubungan Riana yang semakin rapat dengan Ringgo, Rayyan juga membuat pemeriksaan untuk mengetahui latar belakang lelaki itu.</desc>
-  </programme>
-  <programme start="20261225110000 +0000" stop="20261225120000 +0000" channel="tv3">
-    <title>Doa Yang Terlindung 2</title>
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225130000 +0000" channel="tv3">
-    <title>Buletin Utama (2026/2027)</title>
-  </programme>
-  <programme start="20261225130000 +0000" stop="20261225140000 +0000" channel="tv3">
-    <title>Perempuan Sesudah Lafaz</title>
-  </programme>
-  <programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="tv3">
-    <title>Polis Peronda</title>
-    <desc>Unit peronda yang diketuai oleh KPL Bani dan LKPL Amar mengambil tindakan mengekori suspek yang bekerjasama dengan sindiket pelacuran. Zek pula dibantu oleh Bakri mencari adiknya Amalina yang terperangkap dengan dunia pelacuran.</desc>
-  </programme>
-  <programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="tv3">
-    <title>First Lady</title>
-    <desc>Isteri presiden mendakwa Su Yeon berkomplot mencetus konflik di kilang kimia. Ketegangan memuncak apabila Ji Woo diculik oleh Yang Hoon, yang kini mengugut Su Yeon menyerahkan bukti rakaman audio jenayahnya.</desc>
-  </programme>
-  <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="tv3">
-    <title>Nightline (2026/2027)</title>
-  </programme>
-  <programme start="20261225163000 +0000" stop="20261225173000 +0000" channel="tv3">
-    <title>Wow Shop</title>
-  </programme>
-  <programme start="20261225173000 +0000" stop="20261225183000 +0000" channel="tv3">
-    <title>Tertulis Kita Sampai Syurga</title>
-    <desc>Melissa mengetahui perselisihan faham antara Arya dan Luthfi berpunca daripada Syaza. Tidak berpuas hati, Syaza berkomplot dengan Fiona untuk menghancurkan hidup Arya, dan mereka berdua gembira apabila rancangan itu berjaya.</desc>
-  </programme>
-  <programme start="20261225183000 +0000" stop="20261225193000 +0000" channel="tv3">
-    <title>Bukan Puteri Lindungan Bulan</title>
-    <desc>Zafir mengemukakan kepada mahkamah untuk mendapatkan hak penjagaan sepenuhnya  terhadap Lia. Zafir semakin tertekan, jika ada pilihan dia tidak akan menceraikan Lara. Lara bersama Zakuan membangunkan projek berasaskan pertanian.</desc>
-  </programme>
-  <programme start="20261225193000 +0000" stop="20261225203000 +0000" channel="tv3">
-    <title>Reset Jalan Kedua</title>
-    <desc>Kawan-kawan bimbang melihat Aliya membiarkan dirinya dikongkong dan dimanipulasi oleh Khairi.Sikap ganas dan rancangan jahat Khairi membuat Aliya tersedar.Khairi berusaha untuk mencari dan menghalang Aliya daripada membuat laporan polis.</desc>
-  </programme>
-  <programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="tv3">
-    <title>Kapsul Surah (2018)</title>
-    <desc>Bacaan SURAH YAASIN serta terjemahannya.</desc>
-  </programme>
-  <programme start="20261225210000 +0000" stop="20261225213000 +0000" channel="tv3">
-    <title>Bacaan Al-Quran 2014</title>
-    <desc>Bacaan ayat suci Al-Quran surah AR-Rahmman oleh Ustaz Ahmad Tirmizi Hj Ali.</desc>
-  </programme>
-  <programme start="20261225213000 +0000" stop="20261225223000 +0000" channel="tv3">
-    <title>Wow Shop</title>
-  </programme>
-  <programme start="20261225223000 +0000" stop="20261225225000 +0000" channel="tv3">
-    <title>Bacaan Yasin 2025</title>
-    <desc>Bacaan Surah Yasin</desc>
-  </programme>
-  <programme start="20261225225000 +0000" stop="20261226000000 +0000" channel="tv3">
-    <title>Tanyalah Ustaz 2026 (Sat &amp; Sun) : Jan - Dec</title>
-  </programme>
-  <programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="tv3">
-    <title>Wow Shop</title>
-  </programme>
   <programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="tv3">
     <title>Wow Shop</title>
   </programme>
@@ -369,128 +259,124 @@
     <title>Khilaf Yang Tertulis</title>
     <desc>Sejak kejadian itu, Misha yang sedih mengabaikan urusan anak-anak. Yana meminta bantuan bapa saudaranya Amir untuk menasihatkan Misha dan Rizal yang kemurungan. Nasihat Amir berjaya menguatkan semangat Misha sekeluarga.</desc>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="ntv7">
-    <title>Sukses Spm 2025</title>
-    <desc>Episod ini menyediakan perkongsian teknik menjawab soalan bagi kertas peperiksaan Sijil Pelajaran Malaysia (SPM) dengan fokus utama slot ini adalah untuk memberi pendedahan kepada murid tentang bentuk soalan dan teknik menjawab soalan.</desc>
+  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="tv3">
+    <title>Khilaf Yang Tertulis</title>
+    <desc>Sejak kejadian itu, Misha yang sedih mengabaikan urusan anak-anak. Yana meminta bantuan bapa saudaranya Amir untuk menasihatkan Misha dan Rizal yang kemurungan. Nasihat Amir berjaya menguatkan semangat Misha sekeluarga.</desc>
   </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="ntv7">
-    <title>Sukses Spm 2025</title>
-    <desc>Episod ini menyediakan perkongsian teknik menjawab soalan bagi kertas peperiksaan Sijil Pelajaran Malaysia (SPM) dengan fokus utama slot ini adalah untuk memberi pendedahan kepada murid tentang bentuk soalan dan teknik menjawab soalan.</desc>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="ntv7">
-    <title>Menengah Atas 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Atas (Tingkatan 4 dan 5) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="ntv7">
-    <title>Menengah Atas 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Atas (Tingkatan 4 dan 5) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="ntv7">
-    <title>Menengah Rendah 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Rendah (Tingkatan 1, 2 dan 3) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="ntv7">
-    <title>Menengah Rendah 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Rendah (Tingkatan 1, 2 dan 3) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="ntv7">
-    <title>Prasekolah 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Prasekolah berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="ntv7">
-    <title>Tahap I 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Tahap I  (Tahun 1, 2 dan 3) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225043000 +0000" channel="ntv7">
-    <title>Tahap Ii 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Tahap II (Tahun 4, 5 dan 6) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="ntv7">
-    <title>Menengah Atas 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Atas (Tingkatan 4 dan 5) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="ntv7">
-    <title>Buletin Didik 2026 (July - Dec)</title>
-  </programme>
-  <programme start="20261225053000 +0000" stop="20261225063000 +0000" channel="ntv7">
-    <title>Dimensi Didik 2026</title>
-    <desc>Program temu bual ini menampilkan perbincangan bersama Pengarah Bahagian Pengurusan Sekolah Harian mengenai aspirasi dan pelaksanaan Reformasi Sekolah dalam memperkasa pengurusan serta kualiti pendidikan di sekolah.</desc>
-  </programme>
-  <programme start="20261225063000 +0000" stop="20261225070000 +0000" channel="ntv7">
-    <title>Prasekolah 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Prasekolah berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225070000 +0000" stop="20261225073000 +0000" channel="ntv7">
-    <title>Tahap I 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Tahap I  (Tahun 1, 2 dan 3) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225073000 +0000" stop="20261225080000 +0000" channel="ntv7">
-    <title>Tahap Ii 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Tahap II (Tahun 4, 5 dan 6) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="ntv7">
-    <title>Menengah Rendah 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Rendah (Tingkatan 1, 2 dan 3) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225083000 +0000" stop="20261225090000 +0000" channel="ntv7">
-    <title>Menengah Rendah 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Rendah (Tingkatan 1, 2 dan 3) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225090000 +0000" stop="20261225093000 +0000" channel="ntv7">
-    <title>Menengah Atas 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Atas (Tingkatan 4 dan 5) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225093000 +0000" stop="20261225100000 +0000" channel="ntv7">
-    <title>Menengah Atas 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Atas (Tingkatan 4 dan 5) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225100000 +0000" stop="20261225103000 +0000" channel="ntv7">
-    <title>Menengah Atas 24/25</title>
-    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Atas (Tingkatan 4 dan 5) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
-  </programme>
-  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="ntv7">
-    <title>Sukan 24/25</title>
-    <desc>Program ini menyediakan  kemahiran asas dalam pelbagai jenis sukan yang  memainkan peranan penting dalam pembangunan sahsiah murid, pengurusan masa, disiplin diri.dan kepimpinan.</desc>
-  </programme>
-  <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="ntv7">
-    <title>Buletin Didik 2026 (July - Dec)</title>
-  </programme>
-  <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="ntv7">
-    <title>Spin Fighters Season 4</title>
-    <desc>Ryan dan rakan-rakannya cuba memujuk Jojo supaya  tidak bersara dari dunia Spin Fighting. Jojo menyatakan kesanggupannya untuk berlawan semua lawan sekali gus bagi membuktikan kuasanya. Ryan dan rakan-rakannya mula berganding bahu.</desc>
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="ntv7">
-    <title>Sukses Spm 2025</title>
-    <desc>Episod ini menyediakan perkongsian teknik menjawab soalan bagi kertas peperiksaan Sijil Pelajaran Malaysia (SPM) dengan fokus utama slot ini adalah untuk memberi pendedahan kepada murid tentang bentuk soalan dan teknik menjawab soalan.</desc>
-  </programme>
-  <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="ntv7">
-    <title>Sukses Spm 2025</title>
-    <desc>Episod ini menyediakan perkongsian teknik menjawab soalan bagi kertas peperiksaan Sijil Pelajaran Malaysia (SPM) dengan fokus utama slot ini adalah untuk memberi pendedahan kepada murid tentang bentuk soalan dan teknik menjawab soalan.</desc>
-  </programme>
-  <programme start="20261225130000 +0000" stop="20261225140000 +0000" channel="ntv7">
-    <title>Dimensi Didik 2026</title>
-  </programme>
-  <programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="ntv7">
+  <programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="tv3">
     <title>Wow Shop</title>
   </programme>
-  <programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="ntv7">
-    <title>Budak Magik</title>
-    <desc>Ahriman yang kehabisan idea untuk mendapatkan batu permata tersebut telah meminta Salim mencari buluh untuk membuat layang-layang istimewa demi mengambil hati Haikal. Zara dan Haikal pula sedang mencari buluh.</desc>
+  <programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="tv3">
+    <title>Buletin Pagi (2026/2027)</title>
   </programme>
-  <programme start="20261225160000 +0000" stop="20261225230000 +0000" channel="ntv7">
-    <title>Hot Fm@Ntv7 2026</title>
+  <programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="tv3">
+    <title>Malaysia Hari Ini 2026/2027</title>
   </programme>
-  <programme start="20261225230000 +0000" stop="20261225233000 +0000" channel="ntv7">
-    <title>Dino Trainers Season 1</title>
-    <desc>T-Rex terserempak beberapa donosaru selepas melarikan diri dari arena pertempuran. // Artchie dan T-Rex sempat menyertai pertandingan seterusnya setelah kembali semula ke medan pertempuran. Kali ini dia menentang Carol.</desc>
+  <programme start="20261228030000 +0000" stop="20261228033000 +0000" channel="tv3">
+    <title>Supa Strikas (Season 4 - 6)</title>
+    <desc>Vince mengupah DJ Midas Touch untuk mengeluarkan Cool Joe daripada permainannya. Susulan itu, Cool Joe ditawar untuk memasuki nyanyian berkumpulan Ball For All tetapi suaranya ditukar semasa siaran dalam majlis Ball For All.</desc>
   </programme>
-  <programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="ntv7">
-    <title>Kesenian 24/25</title>
-    <desc>Program ini menyediakan pelbagai kemahiran dalam kesenian membabitkan elemen seperti nyanyian, seni tari dan seni visual yang  memainkan peranan penting dalam pembangunan sahsiah murid.</desc>
+  <programme start="20261228033000 +0000" stop="20261228033200 +0000" channel="tv3">
+    <title>Kampong Gatal (Kgg)</title>
+    <desc>Semua pelanggan yang mengunjungi gerai Maya mengalami sakit perut. Dr. Kamal mula menyiasat dan mengambil contoh sambal nasi lemak untuk dianalisis  untuk mendapatkan bukti.</desc>
   </programme>
-  <programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="ntv7">
-    <title>Sukses Spm 2025</title>
-    <desc>Episod ini menyediakan perkongsian teknik menjawab soalan bagi kertas peperiksaan Sijil Pelajaran Malaysia (SPM) dengan fokus utama slot ini adalah untuk memberi pendedahan kepada murid tentang bentuk soalan dan teknik menjawab soalan.</desc>
+  <programme start="20261228033200 +0000" stop="20261228040000 +0000" channel="tv3">
+    <title>Jalan Jalan Cari Makan (2025)</title>
+    <desc>Episod ini hos Nadia Hasnan mengunjungi 3 restoran yang menyediakan pelbagai hidangan menu yang enak iaitu di restoran Dian's Deli, restoran Lankan Crabs yang menyediakan pelbagai menu atau resepi ketam dan di Pok Je Nasi Berlauk.</desc>
+  </programme>
+  <programme start="20261228040000 +0000" stop="20261228040500 +0000" channel="tv3">
+    <title>Wanita Hari Ini Vibe</title>
+  </programme>
+  <programme start="20261228040500 +0000" stop="20261228050000 +0000" channel="tv3">
+    <title>Love Destiny</title>
+    <desc>Ketsurang berbual bersama Dech, Rueang dan Ko Salek lalu mengetahui kenaikan pangkat mereka bergelar Khun, sebelum mengambil kesempatan bertanyakan dasar serta amalan pentadbiran zaman Ayuthaya.</desc>
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="tv3">
+    <title>Spanar Jaya S.1</title>
+    <desc>Suatu hari Zaiton singgah ke bengkel bertemu Misha. Dia adalah pemilik salon kecantikan berdekatan. Pak Selamat pada ketika itu terpaut pada Zaiton pada pandangan pertama. Dengan bantuan Stanley sebagai perunding imej dan pakar Feng Shui.</desc>
+  </programme>
+  <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="tv3">
+    <title>Buletin 130 (2026/2027)</title>
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="tv3">
+    <title>Wow Shop</title>
+  </programme>
+  <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="tv3">
+    <title>Bisik Asmara</title>
+    <desc>Sheila menahan kesedihan. Fikri berterusan memerhati gerak geri Farhan dengan Noreen. Pengakuan Noreen jatuh cinta dengan suami orang meresahkan bapanya. Farhan menegur sikap sensitif Sheila.</desc>
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="tv3">
+    <title>Jaadu Teri Nazar – Daayan Ka Mausam</title>
+    <desc>Kaum Partamvanshi memberi amaran kepada Sia dan Harsh tentang ancaman Kamini. Kamini kemudiannya memerangkap Gauri di alam bayangan dengan bantuan Veena, sekali gus mengganggu acara pemujaan Navratri akibat kehilangan Gauri.</desc>
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="tv3">
+    <title>Wow Shop</title>
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="tv3">
+    <title>Perempuan Tidak Ternikah</title>
+    <desc>Juliana terpengaruh dengan hasutan ibunya dan terus mempersoalkan kenapa nama Keisya Liyana Aurora sama dengan nama anak mereka, Ringgo cuba terangkan hakikat sebenar tetapi tidak diterima oleh Juliana.</desc>
+  </programme>
+  <programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="tv3">
+    <title>Doa Yang Terlindung 2</title>
+    <desc>Irfan menolak hajat Mayesa untuk bertemu dan berbincang.Haikal bergaduh dan sedih kerana tidak sanggup dirinya dibuli dan dihina dengan panggilan anak haram.Tanpa putus asa Mayesa menggunakan Pak De untuk mendekati Irfan.</desc>
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="tv3">
+    <title>Buletin Utama (2026/2027)</title>
+  </programme>
+  <programme start="20261228130000 +0000" stop="20261228130200 +0000" channel="tv3">
+    <title>Mbuzz  (Jul - Dec 2026)</title>
+  </programme>
+  <programme start="20261228130200 +0000" stop="20261228140000 +0000" channel="tv3">
+    <title>Majalah 3 (2026/2027)</title>
+    <desc>MAJALAH 3  membawakan keunikan kisah Malaysia dari aspek kemanusian, makanan, teknologi, sukan, alam sekitar dan jatuh bangunnya sebuah negara bernama Malaysia.</desc>
+  </programme>
+  <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="tv3">
+    <title>Fathi Gabrielle</title>
+    <desc>Selepas konflik dengan Diego, Fathi mula mengakui kesilapannya dan belajar menghargai pengorbanan Clarissa. Dia juga membuat keputusan meninggalkan kerja di pusat tuisyen Marsha.</desc>
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="tv3">
+    <title>Keluarga Untuk Disewa</title>
+    <desc>PS Maryam mengesyaki ada sesuatu tak kena dengan Aina yang sering gatal-gatal dan sesekali bersin kerana setahun PS Maryam, Aina memang alergi pada kucing. PS Maryam cuba mencari puncanya.</desc>
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228163000 +0000" channel="tv3">
+    <title>Nightline (2026/2027)</title>
+  </programme>
+  <programme start="20261228163000 +0000" stop="20261228173000 +0000" channel="tv3">
+    <title>Wow Shop</title>
+  </programme>
+  <programme start="20261228173000 +0000" stop="20261228183000 +0000" channel="tv3">
+    <title>Tertulis Kita Sampai Syurga</title>
+    <desc>Tn. Zahir selaku peguam menjelaskan kedudukan sebenar Luthfi dan Fiona serta menasihati Arya agar memahami situasi itu. Arya akur dengan pandangan ayahnya, lalu Luthfi membawanya bersama anak-anak mereka pergi bercuti.</desc>
+  </programme>
+  <programme start="20261228183000 +0000" stop="20261228193000 +0000" channel="tv3">
+    <title>Doa Yang Terlindung</title>
+    <desc>Haji Mohsein mengasas dan mengendalikan pusat pengajian agama Baitul Khadijah. Rabiatul anak perempuannya bersama Ustaz Irfan merupakan orang kanan Baitul Khadijah. Rabiatul dan Ustaz Irfan sering berselisih pemikiran.</desc>
+  </programme>
+  <programme start="20261228193000 +0000" stop="20261228203000 +0000" channel="tv3">
+    <title>Anugerah Tanpa Cahaya</title>
+    <desc>Husna tidak senang dengan kehadiran ibunya malah mencampakkan makanan yang dibawa oleh ibunya ke dalam tong sampah. Tanpa disedari perbuatan biadap Husna telah dirakam. Lebih menyedihkan apabila Husna menolak ibunya hingga terjatuh.</desc>
+  </programme>
+  <programme start="20261228203000 +0000" stop="20261228210000 +0000" channel="tv3">
+    <title>Kapsul Surah (2018)</title>
+    <desc>Bacaan SURAH AL-WAQIAH serta terjemahannya.</desc>
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228213000 +0000" channel="tv3">
+    <title>Bacaan Al-Quran 2014</title>
+    <desc>Bacaan ayat suci Al-Quran surah Al-Fatihah oleh Ustaz Ahmad Tirmizi Hj Ali &amp; Ustaz Ahmad Tarmizi Abdul Rahman.</desc>
+  </programme>
+  <programme start="20261228213000 +0000" stop="20261228223000 +0000" channel="tv3">
+    <title>Wow Shop</title>
+  </programme>
+  <programme start="20261228223000 +0000" stop="20261228225000 +0000" channel="tv3">
+    <title>Bacaan Yasin 2025</title>
+    <desc>Bacaan Surah Yasin</desc>
+  </programme>
+  <programme start="20261228225000 +0000" stop="20261229000000 +0000" channel="tv3">
+    <title>Tanyalah Ustaz July – Dec 2026</title>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="tv3">
+    <title>Khilaf Yang Tertulis</title>
+    <desc>Misha yang tekad untuk bersama Nordin menimbulkan krisis keluarga. Yana dan Rizal mula bersikap kasar terhadap ibunya. Nordin berjaya meyakinkan Amir yang dia terperangkap dalam hubungan dengan Misha atas rasa simpati.</desc>
   </programme>
   <programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="ntv7">
     <title>Sukses Spm 2025</title>
@@ -752,80 +638,133 @@
     <title>Sukses Spm 2025</title>
     <desc>Episod ini menyediakan perkongsian teknik menjawab soalan bagi kertas peperiksaan Sijil Pelajaran Malaysia (SPM) dengan fokus utama slot ini adalah untuk memberi pendedahan kepada murid tentang bentuk soalan dan teknik menjawab soalan.</desc>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="8tv">
-    <title>Ho Chak! 2025/2026</title>
-    <desc>Episod ini hos Minsley Chin mengunjungi 3 buah restoran di sekitar Kuala Lumpur untuk memperkenal dan menikmati menu istimewa di sana seperti Oversea Seafood KL di Kelab Di Raja Selangor, Victoria Station Ampang di Taman U Thant.</desc>
+  <programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="ntv7">
+    <title>Sukses Spm 2025</title>
+    <desc>Episod ini menyediakan perkongsian teknik menjawab soalan bagi kertas peperiksaan Sijil Pelajaran Malaysia (SPM) dengan fokus utama slot ini adalah untuk memberi pendedahan kepada murid tentang bentuk soalan dan teknik menjawab soalan.</desc>
   </programme>
-  <programme start="20261225003000 +0000" stop="20261225013000 +0000" channel="8tv">
+  <programme start="20261228003000 +0000" stop="20261228010000 +0000" channel="ntv7">
+    <title>Sukses Spm 2025</title>
+    <desc>Episod ini menyediakan perkongsian teknik menjawab soalan bagi kertas peperiksaan Sijil Pelajaran Malaysia (SPM) dengan fokus utama slot ini adalah untuk memberi pendedahan kepada murid tentang bentuk soalan dan teknik menjawab soalan.</desc>
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="ntv7">
+    <title>Menengah Atas 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Atas (Tingkatan 4 dan 5) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="ntv7">
+    <title>Menengah Atas 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Atas (Tingkatan 4 dan 5) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228020000 +0000" stop="20261228023000 +0000" channel="ntv7">
+    <title>Menengah Rendah 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Rendah (Tingkatan 1, 2 dan 3) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228023000 +0000" stop="20261228030000 +0000" channel="ntv7">
+    <title>Menengah Rendah 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Rendah (Tingkatan 1, 2 dan 3) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228030000 +0000" stop="20261228033000 +0000" channel="ntv7">
+    <title>Prasekolah 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Prasekolah berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228033000 +0000" stop="20261228040000 +0000" channel="ntv7">
+    <title>Tahap I 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Tahap I  (Tahun 1, 2 dan 3) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228040000 +0000" stop="20261228043000 +0000" channel="ntv7">
+    <title>Tahap Ii 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Tahap II (Tahun 4, 5 dan 6) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228043000 +0000" stop="20261228050000 +0000" channel="ntv7">
+    <title>Menengah Atas 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Atas (Tingkatan 4 dan 5) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="ntv7">
+    <title>Buletin Didik</title>
+  </programme>
+  <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="ntv7">
+    <title>Majalah Didik 2026</title>
+    <desc>Majalah Didik 2026 mengupas isu pendidikan, pembangunan sahsiah serta perkembangan semasa dunia pembelajaran melalui kupasan informatif dan perbincangan pakar yang relevan dengan pelajar serta masyarakat.</desc>
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228063000 +0000" channel="ntv7">
+    <title>Kelab Podcast</title>
+    <desc>MEMORI SEKOLAH.  Episod ini memaparkan topik mengenai pelajar tahun akhir (Tingkatan 4 &amp; 5) memori di sekolah yang bakal dirindui, persediaan peperiksaan, tips memanfaatkan zaman persekolahan.</desc>
+  </programme>
+  <programme start="20261228063000 +0000" stop="20261228070000 +0000" channel="ntv7">
+    <title>Prasekolah 2026</title>
+    <desc>BUNYI APA TU?  Episod ini membawa murid-murid prasekolah meneroka dunia audio melalui pengalaman pendengaran yang menyeronokkan. Murid akan diajak menutup mata untuk fokus mendengar, mengecam dan meniru pelbagai jenis bunyi di sekeliling mereka.</desc>
+  </programme>
+  <programme start="20261228070000 +0000" stop="20261228073000 +0000" channel="ntv7">
+    <title>Tahap I 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Tahap I  (Tahun 1, 2 dan 3) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228073000 +0000" stop="20261228080000 +0000" channel="ntv7">
+    <title>Tahap Ii 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Tahap II (Tahun 4, 5 dan 6) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228083000 +0000" channel="ntv7">
+    <title>Menengah Rendah 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Rendah (Tingkatan 1, 2 dan 3) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228083000 +0000" stop="20261228090000 +0000" channel="ntv7">
+    <title>Menengah Rendah 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Rendah (Tingkatan 1, 2 dan 3) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228093000 +0000" channel="ntv7">
+    <title>Menengah Atas 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Atas (Tingkatan 4 dan 5) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228093000 +0000" stop="20261228100000 +0000" channel="ntv7">
+    <title>Menengah Atas 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Atas (Tingkatan 4 dan 5) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228103000 +0000" channel="ntv7">
+    <title>Menengah Atas 24/25</title>
+    <desc>Program ini ialah kandungan pengajaran dan pembelajaran (PdP) bagi murid Menengah Atas (Tingkatan 4 dan 5) berdasarkan sukatan pelajaran di sekolah yang menerapkan pelbagai elemen kemahiran, penyampaian ilmu dan juga nilai murni.</desc>
+  </programme>
+  <programme start="20261228103000 +0000" stop="20261228110000 +0000" channel="ntv7">
+    <title>Kesenian 24/25</title>
+    <desc>Program ini menyediakan pelbagai kemahiran dalam kesenian membabitkan elemen seperti nyanyian, seni tari dan seni visual yang  memainkan peranan penting dalam pembangunan sahsiah murid.</desc>
+  </programme>
+  <programme start="20261228110000 +0000" stop="20261228113000 +0000" channel="ntv7">
+    <title>Buletin Didik 2026 (July - Dec)</title>
+  </programme>
+  <programme start="20261228113000 +0000" stop="20261228120000 +0000" channel="ntv7">
+    <title>Ultraman Teo 2026</title>
+    <desc>Ibuki menjelaskan kepada rakan-rakannya bahawa dia sebenarnya adalah Teo namun tidak dipercayai oleh rakan-rakannya. Menurut Ibuki dia dikehendaki bekerjasama dengan UTTF untuk membantu menyelamatkan bumi daripada serangan raksasa.</desc>
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="ntv7">
+    <title>No Listing Available</title>
+    <desc>No listing available</desc>
+    <category>Unknown</category>
+  </programme>
+  <programme start="20261228130000 +0000" stop="20261228133000 +0000" channel="ntv7">
+    <title>Majalah Didik 2026</title>
+    <desc>Majalah Didik 2026 mengupas isu pendidikan, pembangunan sahsiah serta perkembangan semasa dunia pembelajaran melalui kupasan informatif dan perbincangan pakar yang relevan dengan pelajar serta masyarakat.</desc>
+  </programme>
+  <programme start="20261228133000 +0000" stop="20261228140000 +0000" channel="ntv7">
+    <title>Insani</title>
+    <desc>Program ini bertujuan memfokuskan aspek karamah insaniah dan pendidikan manusiawi melalui penerapan nilai-nilai murni dan bimbingan amalan yang baik dalam kehidupan seharian.</desc>
+  </programme>
+  <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="ntv7">
     <title>Wow Shop</title>
   </programme>
-  <programme start="20261225013000 +0000" stop="20261225014500 +0000" channel="8tv">
-    <title>8Tv Morning Express 2026/2027 (Live)</title>
-  </programme>
-  <programme start="20261225014500 +0000" stop="20261225023500 +0000" channel="8tv">
-    <title>Fight For Justice (1 - 250)</title>
-    <desc>Zhou Zheng Zhe bergaduh dengan Jia Feng di pejabat Jerry. Zhou Lai Fa meminta dijual segala saham dan dikembalikan syer yang sepatut diterimanya. Dengan cadangan Jerry, Jia Feng bersetuju untuk menjual saham dalam pelaburannya.</desc>
-  </programme>
-  <programme start="20261225023500 +0000" stop="20261225033000 +0000" channel="8tv">
+  <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="ntv7">
     <title>Wow Shop</title>
   </programme>
-  <programme start="20261225033000 +0000" stop="20261225043000 +0000" channel="8tv">
-    <title>Wow Shop</title>
+  <programme start="20261228160000 +0000" stop="20261228230000 +0000" channel="ntv7">
+    <title>Hot Fm@Ntv7 2026</title>
   </programme>
-  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="8tv">
-    <title>Midday Mandarin News 2026/2027 (Live)</title>
+  <programme start="20261228230000 +0000" stop="20261228233000 +0000" channel="ntv7">
+    <title>Go Go Dino Season 4</title>
+    <desc>Kumpulan Velociraptor menjumpai batu besar yang boleh digunakan untuk membuat api dan menggulingkan batu besar itu ke kampung mereka. //   Adik-beradik Diabloceratops sering menakut-nakutkan rakan dinosaur lain di dalam hutan.</desc>
   </programme>
-  <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="8tv">
-    <title>Heavenly Hand</title>
-    <desc>Atas desakan Situ Jiu, Kim terpaksa berpura-pura mengaku sedang menjalin hubungan dengan Cheng Qing. Dalam pada itu, Jiaming membuat keputusan mengejutkan dengan menolak tawaran uji bakat orkestra simfoni profesional di Beijing.</desc>
+  <programme start="20261228233000 +0000" stop="20261229000000 +0000" channel="ntv7">
+    <title>Kelab Dan Persatuan 24/25</title>
+    <desc>Program ini memberi pengetahuan dan kemahiran asas kepada murid mengenai konsep kegiatan kokurikulum Kelab dan Persatuan; meningkatkan pengetahuan dan kefahaman dalam perancangan serta pengurusan Kelab dan Persatuan.</desc>
   </programme>
-  <programme start="20261225060000 +0000" stop="20261225070000 +0000" channel="8tv">
-    <title>Dive Into Love</title>
-    <desc>Annie menyedari bahawa dia telah salah faham mengenai hubungan ayahnya dengan Shu Feng. Ekoran itu, Annie bertemu Shu Feng dan meminta maaf atas tindak tanduknya yang tidak seharusnya berlaku.</desc>
-  </programme>
-  <programme start="20261225070000 +0000" stop="20261225080000 +0000" channel="8tv">
-    <title>Wow Shop</title>
-  </programme>
-  <programme start="20261225080000 +0000" stop="20261225090000 +0000" channel="8tv">
-    <title>Fight For Justice (251 - 450)</title>
-    <desc>Hui Huang mencadangkan Yi Lin berpindah ke rumah namun ditolak kerana Yi Lin berpura-pura bimbang dibunuh Wan Chao Yuan dan menjejaskan kedudukan Ying Ying sebagai waris keluarga Wu.</desc>
-  </programme>
-  <programme start="20261225090000 +0000" stop="20261225100000 +0000" channel="8tv">
-    <title>Fight For Justice (251 - 450)</title>
-    <desc>Hui Huang merestui perkahwinan Xin Xuan dan Meng Zi setelah berpuas hati dengan hubungan mereka, manakala Xin Xuan berharap Meng Zi segera hamil demi memenuhi syarat mewarisi harta keluarga Wu.</desc>
-  </programme>
-  <programme start="20261225100000 +0000" stop="20261225110000 +0000" channel="8tv">
-    <title>8 E-Pulse 2026</title>
-  </programme>
-  <programme start="20261225110000 +0000" stop="20261225120000 +0000" channel="8tv">
-    <title>The Queen Of Castle</title>
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225130000 +0000" channel="8tv">
-    <title>Mandarin News ( 2026/2027 )</title>
-  </programme>
-  <programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="8tv">
-    <title>1-2-3 Go Macau</title>
-    <desc>Episod ini memaparkan Emily, Victoria, Minsley, Xair dan Song meneruskan penjelajahan mereka di Macao dan melawat beberapa mercu tanda ikonik seperti A-Ma Cultural Village dan Limbungan Kapal Lai Chi Vun.</desc>
-  </programme>
-  <programme start="20261225133000 +0000" stop="20261225150000 +0000" channel="8tv">
-    <title>Family Singing Show Ss6</title>
-    <desc>GRAND FINALE LIVE BROADCAST.  The families who make it to the grand finale will deliver their ultimate performances on the live broadcast stage. The entire nation will witness who will be crowned the champion of &quot;Family Singing Show Season 6!&quot;.</desc>
-  </programme>
-  <programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="8tv">
-    <title>8 E-Pulse 2026</title>
-  </programme>
-  <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="8tv">
-    <title>Till The End Of The Moon</title>
-    <desc>Jiu Ming yang ditangkap ke gaung syaitan oleh puak iblis, berpura-pura bersetuju ditabalkan sebagai raja iblis. Sementara itu, Li Su Su mendapati bahawa Mian Di adalah dalang yang telah membunuh ayah angkatnya Heng Xuan Zi.</desc>
-  </programme>
-  <programme start="20261225170000 +0000" stop="20261225230000 +0000" channel="8tv">
-    <title>Eight Fm @ 8Tv</title>
-  </programme>
-  <programme start="20261225230000 +0000" stop="20261225234500 +0000" channel="8tv">
-    <title>Hokkien Drama</title>
-  </programme>
-  <programme start="20261225234500 +0000" stop="20261226003000 +0000" channel="8tv">
-    <title>Hokkien Drama</title>
+  <programme start="20261229000000 +0000" stop="20261229003000 +0000" channel="ntv7">
+    <title>Sukses Spm 2025</title>
+    <desc>Episod ini menyediakan perkongsian teknik menjawab soalan bagi kertas peperiksaan Sijil Pelajaran Malaysia (SPM) dengan fokus utama slot ini adalah untuk memberi pendedahan kepada murid tentang bentuk soalan dan teknik menjawab soalan.</desc>
   </programme>
   <programme start="20261225234500 +0000" stop="20261226003000 +0000" channel="8tv">
     <title>Hokkien Drama</title>
@@ -969,119 +908,81 @@
     <title>Behind The Scam</title>
     <desc>Sebuah program yang memaparkan inisiatif membongkar penipuan di kalangan rakyat tempatan. Kru mengunjungi mangsa yang menjadi sasaran penipuan untuk memberi kesedaran kepada penonton mengenai kesan penipuan.</desc>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="tv9">
-    <title>Tanyalah Ustaz July – Dec 2026</title>
+  <programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="8tv">
+    <title>Behind The Scam</title>
+    <desc>Sebuah program yang memaparkan inisiatif membongkar penipuan di kalangan rakyat tempatan. Kru mengunjungi mangsa yang menjadi sasaran penipuan untuk memberi kesedaran kepada penonton mengenai kesan penipuan.</desc>
   </programme>
-  <programme start="20261225003000 +0000" stop="20261225013000 +0000" channel="tv9">
+  <programme start="20261228003000 +0000" stop="20261228013000 +0000" channel="8tv">
     <title>Wow Shop</title>
   </programme>
-  <programme start="20261225013000 +0000" stop="20261225023000 +0000" channel="tv9">
+  <programme start="20261228013000 +0000" stop="20261228014500 +0000" channel="8tv">
+    <title>8Tv Morning Express 2026/2027 (Live)</title>
+  </programme>
+  <programme start="20261228014500 +0000" stop="20261228023500 +0000" channel="8tv">
+    <title>Fight For Justice (1 - 250)</title>
+    <desc>Jing Yi terkejut apabila mendapati Jia Feng sengaja menangguhkan penjualan saham demi membuktikan kehebatannya kepada Zai Xing. Selepas dipujuk, Jia Feng akhirnya bersetuju untuk melepaskan kesemua pelaburannya itu.</desc>
+  </programme>
+  <programme start="20261228023500 +0000" stop="20261228033000 +0000" channel="8tv">
     <title>Wow Shop</title>
   </programme>
-  <programme start="20261225023000 +0000" stop="20261225033000 +0000" channel="tv9">
-    <title>Nasi Lemak Kopi O 2026/2027</title>
-    <desc>Nasi Lemak Kopi O akan menghidupkan semula pagi anda dengan sentuhan baharu dan kontemporari. Rancangan ini akan kembali dengan penampilan baharu dan kandungan penuh menarik buat penonton setia kami.</desc>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="tv9">
+  <programme start="20261228033000 +0000" stop="20261228043000 +0000" channel="8tv">
     <title>Wow Shop</title>
   </programme>
-  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="tv9">
-    <title>My #Qurantime 2.0</title>
+  <programme start="20261228043000 +0000" stop="20261228050000 +0000" channel="8tv">
+    <title>Midday Mandarin News 2026/2027 (Live)</title>
   </programme>
-  <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="tv9">
+  <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="8tv">
+    <title>Heavenly Hand</title>
+    <desc>Zhang Tie mengugut Ouyang Zong untuk menyerahkan undi kepada Situ Jiu demi jawatan pengerusi. Sementara itu, Jiaming berjaya dalam uji bakat orkestra namun menolak tawaran itu, manakala Cheng Lang menemui mayat wanita misteri.</desc>
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="8tv">
+    <title>Dive Into Love</title>
+    <desc>Pasukan bola keranjang sekolah yang diasaskan oleh Min Hao dibubarkan kerana mereka  bergaduh dengan ahli pasukan badminton. Mereka kemudian dibantu oleh guru muzik dan akhirnya mereka diberi peluang kedua.</desc>
+  </programme>
+  <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="8tv">
     <title>Wow Shop</title>
   </programme>
-  <programme start="20261225060000 +0000" stop="20261225070000 +0000" channel="tv9">
+  <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="8tv">
+    <title>Fight For Justice (251 - 450)</title>
+    <desc>Hui Huang merestui perkahwinan Xin Xuan dan Meng Zi setelah berpuas hati dengan hubungan mereka, manakala Xin Xuan berharap Meng Zi segera hamil demi memenuhi syarat mewarisi harta keluarga Wu.</desc>
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="8tv">
+    <title>Fight For Justice (251 - 450)</title>
+    <desc>Kumpulan Zi Sheng dan Daisy bertembung dengan Du Yin di jeti lalu merebut beg bagasi yang terjatuh ke laut semasa bergelut, membuatkan Zi Sheng bimbang Qiao Qiao berada di dalamnya.</desc>
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="8tv">
+    <title>8 E-Pulse 2026</title>
+  </programme>
+  <programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="8tv">
+    <title>The Queen Of Castle</title>
+    <desc>Anak lelaki Wing-sing, Yui-fai membuat persembahan mengumpul dana untuk Yayasan Amal Zodiac, namun Wing-sing datang mengheretnya pergi selepas mengetahui hal itu hingga mencetuskan serangan panik pada Yui-fai.</desc>
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="8tv">
+    <title>Mandarin News ( 2026/2027 )</title>
+  </programme>
+  <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="8tv">
+    <title>The Journey Of Legend</title>
+    <desc>Liu Suifeng menyerahkan Token Perintah Wira kepada Li Chenzhou, ketua Geng Quanli. Namun, Li Chenzhou menyedari bahawa token tersebut adalah palsu kerana tidak mempunyai cap jari daripada ketua tiga aliran seni bela diri utama.</desc>
+  </programme>
+  <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="8tv">
     <title>Wow Shop</title>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261225080000 +0000" channel="tv9">
-    <title>Wow Shop</title>
+  <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="8tv">
+    <title>8 E-Pulse 2026</title>
   </programme>
-  <programme start="20261225080000 +0000" stop="20261225090000 +0000" channel="tv9">
-    <title>Spa Q</title>
-    <desc>Helmi memasuki bilik mesyuarat Ahli Lembaga Pengarah Asyura dengan semangat dan keyakinan yang tinggi. Dia yakin hari ini, kerusi CEO Asyura akan jatuh ke tangannya. Sayangnya kesemua Ahli Lembaga Pengarah yang ada memilih untuk mengundi Marlia.</desc>
+  <programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="8tv">
+    <title>The Legend Of Heroes</title>
+    <desc>Mei Chaofeng dan Chen Xuanfeng tekun berlatih kungfu, setelah melarikan diri dari Pulau Bunga Pic. Mereka menggunakan Kitab Sembilan Yin sebagai panduan, sambil memakan racun untuk meningkatkan kekuatan kungfu mereka secara pesat.</desc>
   </programme>
-  <programme start="20261225090000 +0000" stop="20261225093000 +0000" channel="tv9">
-    <title>Cocomelon</title>
-    <desc>Animasi lagu dan puisi berima kanak-kanak.</desc>
+  <programme start="20261228170000 +0000" stop="20261228230000 +0000" channel="8tv">
+    <title>Eightfm @ 8Tv (2026/2027)</title>
   </programme>
-  <programme start="20261225093000 +0000" stop="20261225100000 +0000" channel="tv9">
-    <title>Spin Fighters Season 4</title>
-    <desc>Ryan yang telah memenangi 4 pusingan pertandingan dalam Spin Fighting secara berturut-turut, ingin mengharungi pertempuran yang lebih mencabar. Sam mencadangkan agar mereka meneroka sebuah bangunan terbiar di pinggir bandar.</desc>
+  <programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="8tv">
+    <title>8 E-Pulse 2026</title>
   </programme>
-  <programme start="20261225100000 +0000" stop="20261225103000 +0000" channel="tv9">
-    <title>Jaguh Kartun</title>
-  </programme>
-  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="tv9">
-    <title>Jaguh Kartun</title>
-  </programme>
-  <programme start="20261225110000 +0000" stop="20261225115000 +0000" channel="tv9">
-    <title>Buletin Tv9 2026/2027</title>
-  </programme>
-  <programme start="20261225115000 +0000" stop="20261225124000 +0000" channel="tv9">
-    <title>Nasi Lemak Kopi O 2026/2027</title>
-    <desc>Nasi Lemak Kopi O akan menghidupkan semula pagi anda dengan sentuhan baharu dan kontemporari. Rancangan ini akan kembali dengan penampilan baharu dan kandungan penuh menarik buat penonton setia kami.</desc>
-  </programme>
-  <programme start="20261225124000 +0000" stop="20261225132600 +0000" channel="tv9">
-    <title>Mentor</title>
-  </programme>
-  <programme start="20261225132600 +0000" stop="20261225140000 +0000" channel="tv9">
-    <title>Makan Viral</title>
-    <desc>Episod ini Cef Naem mengembara ke Menara Kuala Lumpur, menara komunikasi tertinggi di Asia Tenggara dan mengunjungi Restoran Siha Zikir Nasi Ayam di situ. Cef kemudian menunjukkan cara memasak Mi Hokkien Udang Goreng Sweet Sour.</desc>
-  </programme>
-  <programme start="20261225140000 +0000" stop="20261225143000 +0000" channel="tv9">
-    <title>Bersamamu 2026/2027</title>
-    <desc>Sebuah program kemanusiaan yang menyelami dan memaparkan kehidupan individu dan keluarga daripada golongan yang kurang bernasib baik. Penonton boleh menyalurkan sumbangan melalui Tabung Bersamamu TV3.</desc>
-  </programme>
-  <programme start="20261225143000 +0000" stop="20261225153000 +0000" channel="tv9">
-    <title>Al-Kuliyyah 2019</title>
-    <desc>Kisah empat Khalifah yang bukan calang-calang di antara 114 orang para sahabat Rasulullah. Mereka adalah pilihan Allah s.w.t. selain Nabi Muhammad sebagai pilihan utama Allah, dalam membawa risalah Islam di muka bumi.</desc>
-  </programme>
-  <programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="tv9">
-    <title>The Streets</title>
-    <desc>Episod ini Qi Razali menjelajah ke Bali, Indonesia membawa penonton menyaksikan tempat-tempat serta aktiviti menarik seperti acara Dress Up Drag di Canggu dan aktiviti dasar laut di pulau Lembongan.</desc>
-  </programme>
-  <programme start="20261225160000 +0000" stop="20261225165000 +0000" channel="tv9">
-    <title>Wow Shop</title>
-  </programme>
-  <programme start="20261225165000 +0000" stop="20261225165500 +0000" channel="tv9">
-    <title>Senang Terhibur Shorts</title>
-  </programme>
-  <programme start="20261225165500 +0000" stop="20261225170000 +0000" channel="tv9">
-    <title>Senang Terhibur Shorts</title>
-  </programme>
-  <programme start="20261225170000 +0000" stop="20261225183000 +0000" channel="tv9">
-    <title>Aku, Kau Dan Dia</title>
-    <desc>Mengisahkan tentang cinta tiga segi antara tiga sahabat Borhan, Ayu dan Fariz. Mereka bertiga amat rapat dan membesar bersama sejak kecil lagi. Borhan tinggal bersama keluarga Fariz setelah kematian bapanya.</desc>
-  </programme>
-  <programme start="20261225183000 +0000" stop="20261225193000 +0000" channel="tv9">
-    <title>Mantera Anjasmoro</title>
-    <desc>Ustaz Kalam merawat Zahid yang sakit teruk sehingga dia sembuh. Ustaz dapat mengesan apa yang berlaku pada Zahid adalah ilmu sihir permainan Anjasmoro. Irfan melamar Sabrina, dia hendak berkahwin dengan Sabrina.</desc>
-  </programme>
-  <programme start="20261225193000 +0000" stop="20261225203000 +0000" channel="tv9">
-    <title>Kool 101@Tv9 (2026)</title>
-  </programme>
-  <programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="tv9">
-    <title>The Streets</title>
-    <desc>Episod ini Qi Razali menjelajah ke Bali, Indonesia membawa penonton menyaksikan tempat-tempat serta aktiviti menarik seperti acara Dress Up Drag di Canggu dan aktiviti dasar laut di pulau Lembongan.</desc>
-  </programme>
-  <programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="tv9">
-    <title>My #Qurantime 2.0</title>
-  </programme>
-  <programme start="20261225220000 +0000" stop="20261225222000 +0000" channel="tv9">
-    <title>Bacaan Yasin 2025</title>
-    <desc>Bacaan Surah Yasin</desc>
-  </programme>
-  <programme start="20261225222000 +0000" stop="20261225223000 +0000" channel="tv9">
-    <title>Kapsul Surah (2018)</title>
-    <desc>Bacaan SURAH AL-MULK serta terjemahannya.</desc>
-  </programme>
-  <programme start="20261225223000 +0000" stop="20261225225000 +0000" channel="tv9">
-    <title>Bacaan Yasin 2025</title>
-    <desc>Bacaan Surah Yasin</desc>
-  </programme>
-  <programme start="20261225225000 +0000" stop="20261226003000 +0000" channel="tv9">
-    <title>Tanyalah Ustaz 2026 (Sat &amp; Sun) : Jan - Dec</title>
+  <programme start="20261229000000 +0000" stop="20261229003000 +0000" channel="8tv">
+    <title>Behind The Scam</title>
+    <desc>Sebuah program yang memaparkan inisiatif membongkar penipuan di kalangan rakyat tempatan. Kru mengunjungi mangsa yang menjadi sasaran penipuan untuk memberi kesedaran kepada penonton mengenai kesan penipuan.</desc>
   </programme>
   <programme start="20261225225000 +0000" stop="20261226003000 +0000" channel="tv9">
     <title>Tanyalah Ustaz 2026 (Sat &amp; Sun) : Jan - Dec</title>
@@ -1301,69 +1202,123 @@ Blippi dan Meekah menemui sebidang tanah kosong rahsia dan cuba mewujudkan sebua
   <programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="tv9">
     <title>Tanyalah Ustaz July – Dec 2026</title>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225020000 +0000" channel="ds">
-    <title>Wayang</title>
+  <programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="tv9">
+    <title>Tanyalah Ustaz July – Dec 2026</title>
   </programme>
-  <programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="ds">
+  <programme start="20261228003000 +0000" stop="20261228013000 +0000" channel="tv9">
     <title>Wow Shop</title>
   </programme>
-  <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="ds">
-    <title>Bukan Puteri Lindungan Bulan</title>
-    <desc>Lara terpaksa melayan Zakuan atas permintaan datuknya. Zakuan mahu Lara berhati-hati dengan Sabrina yang selalu membuat tohmahan terhadapnya melalui Zafir, namun Lara menghalau Zakuan. Zafir tidak dapat menerima Lara.</desc>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="ds">
+  <programme start="20261228013000 +0000" stop="20261228023000 +0000" channel="tv9">
     <title>Wow Shop</title>
   </programme>
-  <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="ds">
-    <title>Chinese Drama</title>
-  </programme>
-  <programme start="20261225060000 +0000" stop="20261225080000 +0000" channel="ds">
-    <title>Wayang</title>
-  </programme>
-  <programme start="20261225080000 +0000" stop="20261225090000 +0000" channel="ds">
+  <programme start="20261228023000 +0000" stop="20261228033000 +0000" channel="tv9">
     <title>Wow Shop</title>
   </programme>
-  <programme start="20261225090000 +0000" stop="20261225100000 +0000" channel="ds">
-    <title>Bukan Puteri Lindungan Bulan</title>
-    <desc>Lara terpaksa melayan Zakuan atas permintaan datuknya. Zakuan mahu Lara berhati-hati dengan Sabrina yang selalu membuat tohmahan terhadapnya melalui Zafir, namun Lara menghalau Zakuan. Zafir tidak dapat menerima Lara.</desc>
-  </programme>
-  <programme start="20261225100000 +0000" stop="20261225110000 +0000" channel="ds">
+  <programme start="20261228033000 +0000" stop="20261228040000 +0000" channel="tv9">
     <title>Wow Shop</title>
   </programme>
-  <programme start="20261225110000 +0000" stop="20261225120000 +0000" channel="ds">
-    <title>Chinese Drama</title>
+  <programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="tv9">
+    <title>My #Qurantime 2.0</title>
+    <desc>My #QuranTime akan meneroka isi kandungan Al-Quran dan mengenali kitab suci bagi umat Islam dengan lebih mendalam.</desc>
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225140000 +0000" channel="ds">
-    <title>Wayang</title>
-  </programme>
-  <programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="ds">
+  <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="tv9">
     <title>Wow Shop</title>
   </programme>
-  <programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="ds">
-    <title>Bukan Puteri Lindungan Bulan</title>
-    <desc>Lara terpaksa melayan Zakuan atas permintaan datuknya. Zakuan mahu Lara berhati-hati dengan Sabrina yang selalu membuat tohmahan terhadapnya melalui Zafir, namun Lara menghalau Zakuan. Zafir tidak dapat menerima Lara.</desc>
+  <programme start="20261228060000 +0000" stop="20261228073000 +0000" channel="tv9">
+    <title>Bintang Tak Berkelip Lagi (U)</title>
+    <desc>Ratna Sari pelakon baharu telah dinasihati oleh tunangnya, Razali setelah menyedari Ratna telah lupa diri dalam dunia glamornya. Ratna tetap tidak berubah malah bersikap sombong dan memandang rendah terhadap Razali.</desc>
   </programme>
-  <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="ds">
-    <title>Wow Shop</title>
+  <programme start="20261228073000 +0000" stop="20261228080000 +0000" channel="tv9">
+    <title>Kak Marr</title>
+    <desc>Cef Di memberitahu dia mahu merisik dengan emak Raftah, Mak Jah. Mak jah memang sangat cerewet untuk pilih menantu sebab itu Raftah sampai umur 37 tahun masih bujang. Mak Jah tolak mati-matian hasrat Cef Di.</desc>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="ds">
-    <title>Bukan Puteri Lindungan Bulan</title>
-    <desc>Lara yang kecewa dengan Zafir membuat keputusan untuk berpisah dengan Zafir. Zafir menyesali sikapnya kerana membuat tuduhan melulu terhadap Lara. Luqman bercadang  membawa Hilda ke bandar untuk bertemu dengan ibunya</desc>
+  <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="tv9">
+    <title>Nasi Lemak Kopi O 2026/2027</title>
+    <desc>Nasi Lemak Kopi O akan menghidupkan semula pagi anda dengan sentuhan baharu dan kontemporari. Rancangan ini akan kembali dengan penampilan baharu dan kandungan penuh menarik buat penonton setia kami.</desc>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="ds">
-    <title>Wow Shop</title>
+  <programme start="20261228090000 +0000" stop="20261228093000 +0000" channel="tv9">
+    <title>Beyblade X (Gen 4)</title>
+    <desc>Blader Y bukanlah satu-satunya orang asing bertopeng yang memburu Pro Blader yang pernah bertarung dengan Karmen X. Seorang pendatang baharu, Blader Z, sedang berkeliaran di jalanan Xenon City mencabar sesiapa sahaja untuk bertarung.</desc>
   </programme>
-  <programme start="20261225190000 +0000" stop="20261225210000 +0000" channel="ds">
-    <title>Lestary Binge</title>
+  <programme start="20261228093000 +0000" stop="20261228100000 +0000" channel="tv9">
+    <title>Oddbods Season 4</title>
+    <desc>HULA SCHOOLA.  Bubbles tidak boleh bermain 'hula hoop' seperti rakan-rakannya. Jadi dia mencipta gelung automatik yang menyebabkan kekacauan hula.</desc>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="ds">
-    <title>Wow Shop</title>
+  <programme start="20261228100000 +0000" stop="20261228103000 +0000" channel="tv9">
+    <title>Bread Barbershop (Season 2)</title>
+    <desc>Wilk sangat mengagumi Bread dan berharap dapat menjadi tukang gunting rambut sehebat idolanya. Apabila seorang pari-pari menunaikan hasratnya, Wilk bertukar tubuh dengan Bread dan berpeluang merasai kehidupan sebagai Bread.</desc>
   </programme>
-  <programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="ds">
-    <title>Wow Shop</title>
+  <programme start="20261228103000 +0000" stop="20261228110000 +0000" channel="tv9">
+    <title>Supa Strikas (Season 4 - 6)</title>
+    <desc>Cool Joe menggunakan empat putaran bola sepak untuk menghantar bola. Apabila pasukan itu dijemput ke studio untuk dirakamkan gerakan mereka untuk perlawanan Liga Super seterusnya, gerakan Cool Joe dianalisa oleh jurulatih Nakama, Ura Giri.</desc>
   </programme>
-  <programme start="20261225230000 +0000" stop="20261226010000 +0000" channel="ds">
-    <title>Lestary Binge</title>
+  <programme start="20261228110000 +0000" stop="20261228115000 +0000" channel="tv9">
+    <title>Buletin Tv9 2026/2027</title>
+  </programme>
+  <programme start="20261228115000 +0000" stop="20261228124000 +0000" channel="tv9">
+    <title>Perisik Cinta Tak Diundang</title>
+    <desc>Tuan Muhsin dapat tahu melalui Mak Tah yang Medina sedang mencari kerja. Tuan Muhsin menawarkan Medina menjadi tukang masak di restorannya. Tuan Muhsin ada restoran di KL, namun restoran itu hidup segan mati tak mahu.</desc>
+  </programme>
+  <programme start="20261228124000 +0000" stop="20261228143000 +0000" channel="tv9">
+    <title>M Rempit Vs Impak Maksima</title>
+    <desc>Shahriman, seorang bekas Mat rempit yang kini bekerja tetap di sebuah woksyop kereta telah menasihatkan kawannya, Bani supaya berhenti daripada menyertai perlumbaan motorsikal haram. Bani pula tidak mempunyai pekerjaan tetap.</desc>
+  </programme>
+  <programme start="20261228143000 +0000" stop="20261228153000 +0000" channel="tv9">
+    <title>Scarlet Heart</title>
+    <desc>Penyesalan mendalam Maharaja Wang So apabila menyedari kebenaran di sebalik surat-surat Hae Soo. Walaupun bergegas mencarinya, segalanya sudah terlambat lalu meninggalkan duka atas salah faham antara mereka.</desc>
+  </programme>
+  <programme start="20261228153000 +0000" stop="20261228160000 +0000" channel="tv9">
+    <title>Kintang Kintung</title>
+    <desc>Episod ini mengupas isu disiplin murid menerusi bual bicara komedi Harun Salim Bachik dan Achey bersama Cikgu Azman serta Cikgu Effendi, diselang-seli sketsa dan lagu parodi bertema persekolahan.</desc>
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228165000 +0000" channel="tv9">
+    <title>Aku</title>
+    <desc>Badrul membawa diri ke bandar tanpa pengetahuan ibu bapa setelah kecewa lamarannya ditolak oleh keluarga Aswani. Akibat tersalah identiti, Badrul teruk dibelasah oleh kumpulan samseng. Sementara itu Acid ambil keputusan berhijrah ke bandar.</desc>
+  </programme>
+  <programme start="20261228165000 +0000" stop="20261228165500 +0000" channel="tv9">
+    <title>Senang Terhibur Shorts 2019</title>
+    <desc>Sketsa komedi pendek dan santai menampilkan gelagat lucu barisan pelawak yang mencuit hati.</desc>
+  </programme>
+  <programme start="20261228165500 +0000" stop="20261228170000 +0000" channel="tv9">
+    <title>Senang Terhibur Shorts 2019</title>
+    <desc>Sketsa komedi pendek dan santai menampilkan gelagat lucu barisan pelawak yang mencuit hati.</desc>
+  </programme>
+  <programme start="20261228170000 +0000" stop="20261228183000 +0000" channel="tv9">
+    <title>Bintang Tak Berkelip Lagi (U)</title>
+    <desc>Ratna Sari pelakon baharu telah dinasihati oleh tunangnya, Razali setelah menyedari Ratna telah lupa diri dalam dunia glamornya. Ratna tetap tidak berubah malah bersikap sombong dan memandang rendah terhadap Razali.</desc>
+  </programme>
+  <programme start="20261228183000 +0000" stop="20261228193000 +0000" channel="tv9">
+    <title>Spa Q</title>
+    <desc>Kepulangan Qistina disambut oleh anak-anaknya dengan penuh keriangan. Walaupun hati Qistina masih terluka, namun demi anak-anaknya, dia kuatkan semangat dan terus sabar mengadap Rizman yang tak henti berusaha untuk memujuknya kembali.</desc>
+  </programme>
+  <programme start="20261228193000 +0000" stop="20261228203000 +0000" channel="tv9">
+    <title>Kool 101@Tv9 (2026)</title>
+  </programme>
+  <programme start="20261228203000 +0000" stop="20261228210000 +0000" channel="tv9">
+    <title>Kak Marr</title>
+    <desc>Cef Di memberitahu dia mahu merisik dengan emak Raftah, Mak Jah. Mak jah memang sangat cerewet untuk pilih menantu sebab itu Raftah sampai umur 37 tahun masih bujang. Mak Jah tolak mati-matian hasrat Cef Di.</desc>
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="tv9">
+    <title>My #Qurantime 2.0</title>
+    <desc>My #QuranTime akan meneroka isi kandungan Al-Quran dan mengenali kitab suci bagi umat Islam dengan lebih mendalam.</desc>
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261228222000 +0000" channel="tv9">
+    <title>Bacaan Yasin 2025</title>
+    <desc>Bacaan Surah Yasin</desc>
+  </programme>
+  <programme start="20261228222000 +0000" stop="20261228223000 +0000" channel="tv9">
+    <title>Kapsul Surah (2018)</title>
+    <desc>Bacaan SURAH AL-MULK serta terjemahannya.</desc>
+  </programme>
+  <programme start="20261228223000 +0000" stop="20261228225000 +0000" channel="tv9">
+    <title>Bacaan Yasin 2025</title>
+    <desc>Bacaan Surah Yasin</desc>
+  </programme>
+  <programme start="20261228225000 +0000" stop="20261229000000 +0000" channel="tv9">
+    <title>Tanyalah Ustaz July – Dec 2026</title>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229003000 +0000" channel="tv9">
+    <title>Tanyalah Ustaz July – Dec 2026</title>
   </programme>
   <programme start="20261225230000 +0000" stop="20261226010000 +0000" channel="ds">
     <title>Lestary Binge</title>
@@ -1503,69 +1458,93 @@ Blippi dan Meekah menemui sebidang tanah kosong rahsia dan cuba mewujudkan sebua
     <title>Aku Bukan Ustazah 2</title>
     <desc>Aminah bengang dengan Sam sebab terlalu mendesak dia untuk mendapatkan rawatan. Bagi Aminah dia ok dan tak payah sibuk dengan hal dia. Sam cakap yang dia risau dengan Aminah. Dr. Syaffiq bawa Omar tinggal dengan dia selama 2 bulan.</desc>
   </programme>
-  <programme start="20261224224500 +0000" stop="20261225002500 +0000" channel="thrill">
-    <title>Open The Coffin</title>
-    <desc>Ghost Hand and his tomb raiders resurface in Jiang City to seek gold in ancient tombs after a 3-year absence. They released an evil spirit from a coffin and all four died at home eventually. Poison and pinholes in the corpses become the sole clue for police investigation. A tomb raid now unfolds as a perplexing and mysterious case.</desc>
+  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="ds">
+    <title>Aku Bukan Ustazah 2</title>
+    <desc>Aminah bengang dengan Sam sebab terlalu mendesak dia untuk mendapatkan rawatan. Bagi Aminah dia ok dan tak payah sibuk dengan hal dia. Sam cakap yang dia risau dengan Aminah. Dr. Syaffiq bawa Omar tinggal dengan dia selama 2 bulan.</desc>
   </programme>
-  <programme start="20261225002500 +0000" stop="20261225015500 +0000" channel="thrill">
-    <title>Anak Perjanjian Syaitan 2</title>
-    <desc>Haunted since childhood, orphan Azlinda believes her torment stems from her parents' dark history. Her friends Zurina, Wati, and Ustaz join forces to end her suffering, but a malevolent demon interrupts their efforts. Will Azlinda succeed in severing the cursed ties that bind her, or is she destined to remain trapped in darkness forever?</desc>
+  <programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="ds">
+    <title>Samarinda</title>
   </programme>
-  <programme start="20261225015500 +0000" stop="20261225033000 +0000" channel="thrill">
-    <title>Never Leave</title>
-    <desc>Strange incidents keep happening in Lin Yue's house after a car accident: her sister cannot see the images of her family members in the mirror; her father is peeping at night; and there is the sound of marbles from the attic every day at dawn. Following the sound to the attic, Lin Yue finds her own death portrait as she opens the door...</desc>
+  <programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="ds">
+    <title>Wow Shop</title>
   </programme>
-  <programme start="20261225033000 +0000" stop="20261225050000 +0000" channel="thrill">
-    <title>Creepy Pasta</title>
-    <desc>Amnesiac Marco awakens imprisoned in an abandoned house surrounded by corpses. Trapped inside, he is forced by a mysterious mastermind to play ten disturbing videos on a flash drive. As deadly curses unfold, he is plagued by terrifying visions while his body, memory and life slowly unravel. With the countdown to death underway, can he survive?</desc>
+  <programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="ds">
+    <title>Sekam Di Dada</title>
+    <desc>Arif ternampak Orkid membersihkan surau kampung yang telah lama dibiarkan tanpa jemaah dan selepas pada itu Arif sendiri mengemasnya bersama Adam. Nazman dan Sara datang memohon maaf daripada ibunya.</desc>
   </programme>
-  <programme start="20261225050000 +0000" stop="20261225064500 +0000" channel="thrill">
-    <title>The Possession Of Leah Dela Cruz</title>
-    <desc>A female police officer relocates to a quiet small town and is drawn into a chilling case involving a girl seemingly possessed by an evil spirit. As her investigation deepens, unsettling truths emerge. She soon realises this is not just an exorcism, but a psychological battle that uncovers the town’s dark secrets.</desc>
+  <programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="ds">
+    <title>Wow Shop</title>
   </programme>
-  <programme start="20261225064500 +0000" stop="20261225082500 +0000" channel="thrill">
-    <title>Open The Coffin</title>
-    <desc>Ghost Hand and his tomb raiders resurface in Jiang City to seek gold in ancient tombs after a 3-year absence. They released an evil spirit from a coffin and all four died at home eventually. Poison and pinholes in the corpses become the sole clue for police investigation. A tomb raid now unfolds as a perplexing and mysterious case.</desc>
+  <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="ds">
+    <title>The Memoir Of Majie</title>
+    <desc>Yu Hong selalu mengingatkan dirinya bahawa dia adalah seorang MAJIE (pembantu rumah) serta telah bertekad untuk tidak berkahwin untuk seumur hidup walaupun dia menyukai Chen Hui.</desc>
   </programme>
-  <programme start="20261225082500 +0000" stop="20261225095500 +0000" channel="thrill">
-    <title>Anak Perjanjian Syaitan 2</title>
-    <desc>Haunted since childhood, orphan Azlinda believes her torment stems from her parents' dark history. Her friends Zurina, Wati, and Ustaz join forces to end her suffering, but a malevolent demon interrupts their efforts. Will Azlinda succeed in severing the cursed ties that bind her, or is she destined to remain trapped in darkness forever?</desc>
+  <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="ds">
+    <title>Aku Bukan Ustazah 2</title>
+    <desc>Aminah bengang dengan Sam sebab terlalu mendesak dia untuk mendapatkan rawatan. Bagi Aminah dia ok dan tak payah sibuk dengan hal dia. Sam cakap yang dia risau dengan Aminah. Dr. Syaffiq bawa Omar tinggal dengan dia selama 2 bulan.</desc>
   </programme>
-  <programme start="20261225095500 +0000" stop="20261225113000 +0000" channel="thrill">
-    <title>Never Leave</title>
-    <desc>Strange incidents keep happening in Lin Yue's house after a car accident: her sister cannot see the images of her family members in the mirror; her father is peeping at night; and there is the sound of marbles from the attic every day at dawn. Following the sound to the attic, Lin Yue finds her own death portrait as she opens the door...</desc>
+  <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="ds">
+    <title>Samarinda</title>
   </programme>
-  <programme start="20261225113000 +0000" stop="20261225130000 +0000" channel="thrill">
-    <title>Creepy Pasta</title>
-    <desc>Amnesiac Marco awakens imprisoned in an abandoned house surrounded by corpses. Trapped inside, he is forced by a mysterious mastermind to play ten disturbing videos on a flash drive. As deadly curses unfold, he is plagued by terrifying visions while his body, memory and life slowly unravel. With the countdown to death underway, can he survive?</desc>
+  <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="ds">
+    <title>Wow Shop</title>
   </programme>
-  <programme start="20261225130000 +0000" stop="20261225144000 +0000" channel="thrill">
-    <title>Get In The Dark</title>
-    <desc>A reporter hears three horror stories when investigating a case of the paper doll spirit 20 years ago. Miss Qiao had died in vain then, and her butler paid a paper craftsman to make a paper doll to be buried with her. Miss Qiao’s spirit is revived to take revenge when the doll’s eyes are drawn, and a series of horrible events begins to happen...</desc>
+  <programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="ds">
+    <title>Sekam Di Dada</title>
+    <desc>Arif ternampak Orkid membersihkan surau kampung yang telah lama dibiarkan tanpa jemaah dan selepas pada itu Arif sendiri mengemasnya bersama Adam. Nazman dan Sara datang memohon maaf daripada ibunya.</desc>
   </programme>
-  <programme start="20261225144000 +0000" stop="20261225161000 +0000" channel="thrill">
-    <title>Room For Rent</title>
-    <desc>Lonely widow Joyce rents out a room in her house and becomes dangerously obsessed with a younger guest. Desperate for love, she is willing to eliminate anyone hindering her pursuit of happiness, and a chilling tale of obsession unfolds.</desc>
+  <programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="ds">
+    <title>Wow Shop</title>
   </programme>
-  <programme start="20261225161000 +0000" stop="20261225173500 +0000" channel="thrill">
-    <title>Detrimental</title>
-    <desc>You Ji Ren is a blind man who works at a factory on an outlying island. When the factory is cut off from the outside world by a hurricane one day, a monster appears and turns whoever sees it into black shadows. As You cannot see the monster, he is able to help his other co-workers escape safely and fight to kill the monster.</desc>
+  <programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="ds">
+    <title>The Memoir Of Majie</title>
+    <desc>Taking place in the Shunde district in China’s Guangdong province back in 1957, the lead role, Lei Yu Hong tries to run away from an arranged marriage. With the help of her hometown best friend, Xue Feng Xian, she successfully injures the groom.</desc>
   </programme>
-  <programme start="20261225173500 +0000" stop="20261225191000 +0000" channel="thrill">
-    <title>Red Rain</title>
-    <desc>After his wealthy parents cut him off, Gab works the night shift at a convenience store. One stormy night, a soaked woman in white walks in; as Gab approaches, she vanishes into thin air. From then on, Gab is plagued by nightmares, pushing his sanity to the edge. He investigates her identity, only to uncover a bone-chilling truth.</desc>
+  <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="ds">
+    <title>Aku Bukan Ustazah 2</title>
+    <desc>Aminah bengang dengan Sam sebab terlalu mendesak dia untuk mendapatkan rawatan. Bagi Aminah dia ok dan tak payah sibuk dengan hal dia. Sam cakap yang dia risau dengan Aminah. Dr. Syaffiq bawa Omar tinggal dengan dia selama 2 bulan.</desc>
   </programme>
-  <programme start="20261225191000 +0000" stop="20261225210000 +0000" channel="thrill">
-    <title>Whisper Of Silent Body</title>
-    <desc>Renowned as the &quot;corpse whisperer,&quot; forensic pathologist Qin Ming uncovers vital clues from the corpses. During a homicide investigation, he unravels a murder case sixteen years ago in the snowy mountain with his assistant and a detective. Together, they unveil the secrets of the mysterious homicide.</desc>
+  <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="ds">
+    <title>Samarinda</title>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261225224000 +0000" channel="thrill">
-    <title>Get In The Dark</title>
-    <desc>A reporter hears three horror stories when investigating a case of the paper doll spirit 20 years ago. Miss Qiao had died in vain then, and her butler paid a paper craftsman to make a paper doll to be buried with her. Miss Qiao’s spirit is revived to take revenge when the doll’s eyes are drawn, and a series of horrible events begins to happen...</desc>
+  <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="ds">
+    <title>Wow Shop</title>
   </programme>
-  <programme start="20261225224000 +0000" stop="20261226001000 +0000" channel="thrill">
-    <title>Room For Rent</title>
-    <desc>Lonely widow Joyce rents out a room in her house and becomes dangerously obsessed with a younger guest. Desperate for love, she is willing to eliminate anyone hindering her pursuit of happiness, and a chilling tale of obsession unfolds.</desc>
+  <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="ds">
+    <title>Sekam Di Dada</title>
+    <desc>Arif ternampak Orkid membersihkan surau kampung yang telah lama dibiarkan tanpa jemaah dan selepas pada itu Arif sendiri mengemasnya bersama Adam. Nazman dan Sara datang memohon maaf daripada ibunya.</desc>
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="ds">
+    <title>Wow Shop</title>
+  </programme>
+  <programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="ds">
+    <title>The Memoir Of Majie</title>
+    <desc>Taking place in the Shunde district in China’s Guangdong province back in 1957, the lead role, Lei Yu Hong tries to run away from an arranged marriage. With the help of her hometown best friend, Xue Feng Xian, she successfully injures the groom.</desc>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="ds">
+    <title>Aku Bukan Ustazah 2</title>
+    <desc>Setelah selesai sesi dengan Dr Syafiq, Aminah terserempak dengan Omar di luar klinik yang membuatkan dia gugup dan ketakutan. Bapa mertua Aminah ingin menyelesaikan kes wasiat yang ditinggalkan oleh arwah Adam.</desc>
+  </programme>
+  <programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="ds">
+    <title>Samarinda</title>
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="ds">
+    <title>Wow Shop</title>
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="ds">
+    <title>Sekam Di Dada</title>
+    <desc>Nasir datang ke kampung Orkid dan menuntut Orkid balik ke rumah tetapi Orkid menolak dan membiarkan Nasir di luar rumahnya. Sara pula menghadapi masalah apabila Rizal terus mendesaknya untuk teruskan perhubungan mereka.</desc>
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="ds">
+    <title>Wow Shop</title>
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="ds">
+    <title>The Memoir Of Majie</title>
+    <desc>Yu Hong sangat kecewa setelah mendapati Guan Zhan He menipu wang Feng Xian untuk membeli rantai emas untuk teman wanitanya.</desc>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="ds">
+    <title>Aku Bukan Ustazah 2</title>
+    <desc>Setelah selesai sesi dengan Dr Syafiq, Aminah terserempak dengan Omar di luar klinik yang membuatkan dia gugup dan ketakutan. Bapa mertua Aminah ingin menyelesaikan kes wasiat yang ditinggalkan oleh arwah Adam.</desc>
   </programme>
   <programme start="20261225224000 +0000" stop="20261226001000 +0000" channel="thrill">
     <title>Room For Rent</title>
@@ -1695,65 +1674,77 @@ Blippi dan Meekah menemui sebidang tanah kosong rahsia dan cuba mewujudkan sebua
     <title>7Ujuh</title>
     <desc>7 friends go on a road trip to a remote bungalow run by a village head and his daughter Suri. They host a party and ask Suri to help. Things spiral out of control and Suri is raped. Before killing herself, she curses them to be haunted in their dreams. As the friends are killed off one by one, they must break the curse to escape their deadly fate.</desc>
   </programme>
-  <programme start="20261224233812 +0000" stop="20261225001834 +0000" channel="fifa">
-    <title>World Champions: France 2018</title>
-    <desc>The glorious victory of France at the 2018 FIFA World Cup™ in Russia.</desc>
+  <programme start="20261227223500 +0000" stop="20261228001000 +0000" channel="thrill">
+    <title>7Ujuh</title>
+    <desc>7 friends go on a road trip to a remote bungalow run by a village head and his daughter Suri. They host a party and ask Suri to help. Things spiral out of control and Suri is raped. Before killing herself, she curses them to be haunted in their dreams. As the friends are killed off one by one, they must break the curse to escape their deadly fate.</desc>
   </programme>
-  <programme start="20261225001834 +0000" stop="20261225021301 +0000" channel="fifa">
-    <title>Netherlands V Cameroon | Group E | Fifa Women'S World Cup France 2019™ | Full Match Replay</title>
-    <desc>Watch the full match replay between Netherlands and Cameroon from Valenciennes, 15 June 2019.</desc>
+  <programme start="20261228001000 +0000" stop="20261228015000 +0000" channel="thrill">
+    <title>The Devil'S Vortex</title>
+    <desc>In Ojai, California, a mysterious spiritual vortex is said to unleash dark forces upon anyone who enters its domain. Through six interconnected horror tales, the terrifying secrets of a cursed house and its doomed inhabitants are revealed, exposing the sinister power lurking behind the Devil's Vortex.</desc>
   </programme>
-  <programme start="20261225021301 +0000" stop="20261225052810 +0000" channel="fifa">
-    <title>England V Nigeria | Round Of 16 | Fifa Women'S World Cup Australia &amp; New Zealand 2023™ | Full Match Replay</title>
-    <desc>Watch the full match replay between England and Nigeria at Brisbane Stadium, Brisbane.</desc>
+  <programme start="20261228015000 +0000" stop="20261228033000 +0000" channel="thrill">
+    <title>Fate Jealous Greed</title>
+    <desc>The film consists of three short horror stories: a man tries to survive after he received a haunted mail predicting his death; while a man mourns the death of his beloved wife, she becomes a ghost and tries to communicate with him; three brothers clash over the care options of their elderly mother during dinner, leading to a terrifying murder.</desc>
   </programme>
-  <programme start="20261225052810 +0000" stop="20261225072150 +0000" channel="fifa">
-    <title>Australia V Japan | Quarter-Finals | Fifa Women'S World Cup Canada 2015™ | Full Match Replay</title>
-    <desc>Watch the full match replay between Australia and Japan played at Commonwealth Stadium, Edmonton.</desc>
+  <programme start="20261228033000 +0000" stop="20261228050000 +0000" channel="thrill">
+    <title>Evie</title>
+    <desc>When young Evie discovers a cursed necklace washed up on the beach, she is unaware of the malevolent force tied to it. As the necklace's dark power begins to grip her, she inadvertently awakens a deadly water demon intent on claiming her and everyone she holds dear.</desc>
   </programme>
-  <programme start="20261225072150 +0000" stop="20261225074958 +0000" channel="fifa">
-    <title>The Missed Chance: Messi'S Russia 2018 World Cup</title>
-    <desc>See how Lionel Messi performed in the 2018 FIFA World Cup™</desc>
+  <programme start="20261228050000 +0000" stop="20261228063500 +0000" channel="thrill">
+    <title>The Getaway</title>
+    <desc>Three KOLs embark on a live-streaming trip to a remote island. However, they are deceived by a mysterious old woman who traps them, intending to find brides for her disabled grandsons. As they realise they have been captured, they must race against time to escape this nightmare island.</desc>
   </programme>
-  <programme start="20261225074958 +0000" stop="20261225095538 +0000" channel="fifa">
-    <title>Germany V Japan | Group E | Fifa World Cup Qatar 2022™ | Full Match Replay</title>
-    <desc>Watch the full match replay between Germany and Japan played at Khalifa International Stadium, Ar-Rayyan.</desc>
+  <programme start="20261228063500 +0000" stop="20261228081000 +0000" channel="thrill">
+    <title>7Ujuh</title>
+    <desc>7 friends go on a road trip to a remote bungalow run by a village head and his daughter Suri. They host a party and ask Suri to help. Things spiral out of control and Suri is raped. Before killing herself, she curses them to be haunted in their dreams. As the friends are killed off one by one, they must break the curse to escape their deadly fate.</desc>
   </programme>
-  <programme start="20261225095538 +0000" stop="20261225105819 +0000" channel="fifa">
-    <title>Moments | The Official Film Of The 2023 Fifa Women’S World Cup™</title>
-    <desc>A review of key moments in the biggest women’s sporting event in the World, both on and off the pitch.</desc>
+  <programme start="20261228081000 +0000" stop="20261228095000 +0000" channel="thrill">
+    <title>The Devil'S Vortex</title>
+    <desc>In Ojai, California, a mysterious spiritual vortex is said to unleash dark forces upon anyone who enters its domain. Through six interconnected horror tales, the terrifying secrets of a cursed house and its doomed inhabitants are revealed, exposing the sinister power lurking behind the Devil's Vortex.</desc>
   </programme>
-  <programme start="20261225105819 +0000" stop="20261225125246 +0000" channel="fifa">
-    <title>Netherlands V Cameroon | Group E | Fifa Women'S World Cup France 2019™ | Full Match Replay</title>
-    <desc>Watch the full match replay between Netherlands and Cameroon from Valenciennes, 15 June 2019.</desc>
+  <programme start="20261228095000 +0000" stop="20261228113000 +0000" channel="thrill">
+    <title>Fate Jealous Greed</title>
+    <desc>The film consists of three short horror stories: a man tries to survive after he received a haunted mail predicting his death; while a man mourns the death of his beloved wife, she becomes a ghost and tries to communicate with him; three brothers clash over the care options of their elderly mother during dinner, leading to a terrifying murder.</desc>
   </programme>
-  <programme start="20261225125246 +0000" stop="20261225160756 +0000" channel="fifa">
-    <title>England V Nigeria | Round Of 16 | Fifa Women'S World Cup Australia &amp; New Zealand 2023™ | Full Match Replay</title>
-    <desc>Watch the full match replay between England and Nigeria at Brisbane Stadium, Brisbane.</desc>
+  <programme start="20261228113000 +0000" stop="20261228130000 +0000" channel="thrill">
+    <title>Evie</title>
+    <desc>When young Evie discovers a cursed necklace washed up on the beach, she is unaware of the malevolent force tied to it. As the necklace's dark power begins to grip her, she inadvertently awakens a deadly water demon intent on claiming her and everyone she holds dear.</desc>
   </programme>
-  <programme start="20261225160756 +0000" stop="20261225180135 +0000" channel="fifa">
-    <title>Australia V Japan | Quarter-Finals | Fifa Women'S World Cup Canada 2015™ | Full Match Replay</title>
-    <desc>Watch the full match replay between Australia and Japan played at Commonwealth Stadium, Edmonton.</desc>
+  <programme start="20261228130000 +0000" stop="20261228143500 +0000" channel="thrill">
+    <title>Ghost Wedding</title>
+    <desc>Photographer Chi Shing can see spirits and is haunted by a mysterious woman in red, who causes those around him to die one by one. When Sze Tung, the girl he loves, also dies, he vows to uncover the truth, and finds a ghost marriage rooted in family feuds and a decades-old curse dating back to the 1970s.</desc>
   </programme>
-  <programme start="20261225180135 +0000" stop="20261225182943 +0000" channel="fifa">
-    <title>The Missed Chance: Messi'S Russia 2018 World Cup</title>
-    <desc>See how Lionel Messi performed in the 2018 FIFA World Cup™</desc>
+  <programme start="20261228143500 +0000" stop="20261228160000 +0000" channel="thrill">
+    <title>Chapter 1 Mae Nak Reborn</title>
+    <desc>Mae Nak the ghost wife returns to take revenge for a pregnant woman who is sexually assaulted and loses her baby. No one can identify the assailant except Mae Nak, who turns into an evil spirit in order to punish the assailant for his evil deeds.</desc>
   </programme>
-  <programme start="20261225182943 +0000" stop="20261225203523 +0000" channel="fifa">
-    <title>Germany V Japan | Group E | Fifa World Cup Qatar 2022™ | Full Match Replay</title>
-    <desc>Watch the full match replay between Germany and Japan played at Khalifa International Stadium, Ar-Rayyan.</desc>
+  <programme start="20261228160000 +0000" stop="20261228173000 +0000" channel="thrill">
+    <title>Night Watch</title>
+    <desc>After a car accident erases his memory, Wang Ren Jie becomes a night guard at an abandoned building. Hours after their shift change, the previous guard is found murdered in a locked room, making Wang the prime suspect. As eerie events unfold, three vengeful ghosts appear and reveal a revenge plot. With misfortune piling up, is it fate or a curse?</desc>
   </programme>
-  <programme start="20261225203523 +0000" stop="20261225213804 +0000" channel="fifa">
-    <title>Moments | The Official Film Of The 2023 Fifa Women’S World Cup™</title>
-    <desc>A review of key moments in the biggest women’s sporting event in the World, both on and off the pitch.</desc>
+  <programme start="20261228173000 +0000" stop="20261228184500 +0000" channel="thrill">
+    <title>The Ones You Didn'T Burn</title>
+    <desc>After their father's death, Nathan and his sister return to their family home to prepare it for sale. While there, Nathan discovers that the land was stolen from the ancestors of two women accused of witchcraft. As he delves deeper, he uncovers an occult conspiracy linked to their father's death which now threatens them both.</desc>
   </programme>
-  <programme start="20261225213804 +0000" stop="20261225233231 +0000" channel="fifa">
-    <title>Netherlands V Cameroon | Group E | Fifa Women'S World Cup France 2019™ | Full Match Replay</title>
-    <desc>Watch the full match replay between Netherlands and Cameroon from Valenciennes, 15 June 2019.</desc>
+  <programme start="20261228184500 +0000" stop="20261228194000 +0000" channel="thrill">
+    <title>Sinister</title>
+    <desc>Jing Wen, a struggling drama student, takes on a modelling job to help cover her tuition costs. As she becomes a model for an enigmatic artist specializing in expressive human body sketches, Jing Wen accidentally uncovers a shocking truth, plunging her into a desperate fight for survival.</desc>
   </programme>
-  <programme start="20261225233231 +0000" stop="20261226003513 +0000" channel="fifa">
-    <title>Moments | The Official Film Of The 2023 Fifa Women’S World Cup™</title>
-    <desc>A review of key moments in the biggest women’s sporting event in the World, both on and off the pitch.</desc>
+  <programme start="20261228194000 +0000" stop="20261228210000 +0000" channel="thrill">
+    <title>Ten Minutes To Midnight</title>
+    <desc>Radio host Amy is bitten by a mysterious bat, but she returns to the station to host that night’s late-night show. Instead, she is set up and fired by her ruthless boss, then replaced by a newcomer. As a violent storm traps everyone in the station and her mysterious wound worsens, Amy gradually loses control and unleashes a bloody massacre.</desc>
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228223500 +0000" channel="thrill">
+    <title>Ghost Wedding</title>
+    <desc>Photographer Chi Shing can see spirits and is haunted by a mysterious woman in red, who causes those around him to die one by one. When Sze Tung, the girl he loves, also dies, he vows to uncover the truth, and finds a ghost marriage rooted in family feuds and a decades-old curse dating back to the 1970s.</desc>
+  </programme>
+  <programme start="20261228223500 +0000" stop="20261229000000 +0000" channel="thrill">
+    <title>Chapter 1 Mae Nak Reborn</title>
+    <desc>Mae Nak the ghost wife returns to take revenge for a pregnant woman who is sexually assaulted and loses her baby. No one can identify the assailant except Mae Nak, who turns into an evil spirit in order to punish the assailant for his evil deeds.</desc>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229013000 +0000" channel="thrill">
+    <title>Night Watch</title>
+    <desc>After a car accident erases his memory, Wang Ren Jie becomes a night guard at an abandoned building. Hours after their shift change, the previous guard is found murdered in a locked room, making Wang the prime suspect. As eerie events unfold, three vengeful ghosts appear and reveal a revenge plot. With misfortune piling up, is it fate or a curse?</desc>
   </programme>
   <programme start="20261225233231 +0000" stop="20261226003513 +0000" channel="fifa">
     <title>Moments | The Official Film Of The 2023 Fifa Women’S World Cup™</title>
@@ -1859,6 +1850,21 @@ Blippi dan Meekah menemui sebidang tanah kosong rahsia dan cuba mewujudkan sebua
     <title>Fifa+ Stream. Free. Live.</title>
   </programme>
   <programme start="20261227220000 +0000" stop="20261228040000 +0000" channel="fifa">
+    <title>Fifa+ Stream. Free. Live.</title>
+  </programme>
+  <programme start="20261227220000 +0000" stop="20261228040000 +0000" channel="fifa">
+    <title>Fifa+ Stream. Free. Live.</title>
+  </programme>
+  <programme start="20261228040000 +0000" stop="20261228100000 +0000" channel="fifa">
+    <title>Fifa+ Stream. Free. Live.</title>
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228160000 +0000" channel="fifa">
+    <title>Fifa+ Stream. Free. Live.</title>
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228220000 +0000" channel="fifa">
+    <title>Fifa+ Stream. Free. Live.</title>
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261229040000 +0000" channel="fifa">
     <title>Fifa+ Stream. Free. Live.</title>
   </programme>
 </tv>
